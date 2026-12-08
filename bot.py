@@ -15,7 +15,7 @@ from threading import Thread
 # --- CONFIGURACIÓN DE FLASK (KEEP-ALIVE) ---
 app = Flask('')
 
-@app.route('/')
+@app.route('/', methods=['GET', 'HEAD'])
 def home():
     return "Bot is alive!"
 
